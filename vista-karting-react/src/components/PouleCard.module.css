@@ -1,0 +1,78 @@
+.card {
+  background-color: var(--vistagroen);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  color: white;
+  width: 250px;
+  flex-shrink: 0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+}
+
+.title {
+  font-size: 1.2rem;
+  color: var(--vistarood);
+  margin-bottom: 6px;
+}
+
+.desc {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin-bottom: 10px;
+}
+
+.details {
+  background: rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  font-size: 0.82rem;
+}
+
+.details p {
+  margin: 3px 0;
+}
+
+.teams {
+  display: flex;
+  gap: 8px;
+}
+
+.teamBox {
+  flex: 1;
+  background: rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.82rem;
+}
+
+.teamBox strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--vistarood);
+}
+
+.teamBox ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: white;
+  border-radius: 8px;
+}
+
+.teamBox ul li {
+  color: var(--vistagroen);
+  padding: 6px 8px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  font-weight: 600;
+}
+
+.teamBox ul li:last-child {
+  border-bottom: none;
+}

@@ -1,0 +1,82 @@
+.header {
+  background-color: var(--vistagroen);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 56px;
+  position: relative;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  z-index: 200;
+}
+
+.logo {
+  color: white;
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.menuIcon {
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: none;
+  padding: 4px 8px;
+}
+
+.nav {
+  display: flex;
+  gap: 4px;
+}
+
+.navLink {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.85);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navLink:hover {
+  background: rgba(255,255,255,0.12);
+  color: white;
+}
+
+.active {
+  background: rgba(229, 106, 84, 0.3);
+  color: var(--vistarood);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .menuIcon {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    right: 0;
+    background-color: #333;
+    flex-direction: column;
+    padding: 8px 0;
+  }
+
+  .navOpen {
+    display: flex;
+  }
+
+  .navLink {
+    border-radius: 0;
+    padding: 12px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+}

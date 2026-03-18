@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p c:/Users/nancy/Downloads/vista-karting)",
+      "Bash(mv c:/Users/nancy/Downloads/vista-karting-react/vista-karting-api c:/Users/nancy/Downloads/vista-karting/vista-karting-api)",
+      "Bash(powershell -Command \"Move-Item -Path ''C:\\\\Users\\\\nancy\\\\Downloads\\\\vista-karting-react\\\\vista-karting-api'' -Destination ''C:\\\\Users\\\\nancy\\\\Downloads\\\\vista-karting\\\\vista-karting-api''\")",
+      "Bash(powershell -Command \"Move-Item -Path ''C:\\\\Users\\\\nancy\\\\Downloads\\\\vista-karting-react'' -Destination ''C:\\\\Users\\\\nancy\\\\Downloads\\\\vista-karting\\\\vista-karting-react''\")"
+    ]
+  }
+}

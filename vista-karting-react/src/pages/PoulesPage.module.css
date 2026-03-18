@@ -1,0 +1,60 @@
+.main {
+  padding: 24px 20px 50px;
+}
+
+.titleBadge {
+  background-color: var(--vistagroen);
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 800;
+  padding: 10px 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.navRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  max-width: 95%;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.navBtn {
+  background-color: var(--vistarood);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.navBtn:hover {
+  background-color: #c9533e;
+  transform: translateY(-2px);
+}
+
+.poulesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: rgba(229, 106, 84, 0.85);
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  max-width: 1100px;
+}
+
+.msg {
+  color: white;
+  font-size: 1rem;
+  padding: 20px;
+}
